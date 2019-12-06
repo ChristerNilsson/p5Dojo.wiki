@@ -1,5 +1,5 @@
 ### Education
-[p5Dojo](https://github.com/ChristerNilsson/Lab/tree/master/p5Dojo)
+[p5Dojo](https://christernilsson.github.io/p5Dojo/)
     <br><a href="../p5Assert">p5Assert</a>
     <br><a href="2019/073-CoordTrainerX-1D">Coord TrainerX 1D</a> <!-- execute -->
     <br><a href="2019/074-CoordTrainerY-1D">Coord TrainerY 1D</a> <!-- execute -->
