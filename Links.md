@@ -57,7 +57,7 @@
 * [Pacman Lampa](https://christernilsson.github.io/Lab/2019/112-PacManLamp/index.html) 
 [Original](https://www.temashop.se/pac-man-lampe?gclid=CjwKCAiAlajvBRB_EiwA4vAqiPQwdUn_vzax54ld458w55zosBFaetdyHciywyVdRFpSVphlzBgo5BoCeVUQAvD_BwE)
 
-* [Personval](https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem)
+* [Run](https://christernilsson.github.io/Lab/2019/010B-Personval/index.html) [Personval](https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem)
 * [ADHD Clock](https://github.com/ChristerNilsson/Lab/tree/master/2018/096-ADHD%20Clock#adhd-clock)
 * [Resistor Calculator](https://github.com/ChristerNilsson/Lab/tree/master/2080-Resistor%20Calculator#calculator-for-resistors-in-series-and-parallel)
 * [Time Measurer](https://github.com/ChristerNilsson/Lab/tree/master/2018/078-TimeMeasurer#timemeasurer)
