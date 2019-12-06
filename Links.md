@@ -41,7 +41,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder/index.html) [Taiwanese Remainder](https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder)
 * [Run](https://christernilsson.github.io/Lab/2017/136-Lettero/index.html) [Lettero](https://github.com/ChristerNilsson/Lab/tree/master/2017/136-Lettero#136-lettero)
 * [Run](https://christernilsson.github.io/ColorPair/index.html) [ColorPair](https://github.com/ChristerNilsson/ColorPair#colorpair) 
-* [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
+* [Run](https://christernilsson.github.io/Shortcut/index.html) [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
 * [p5Complex](https://github.com/ChristerNilsson/p5Complex#p5complex)
 * [Rubik Square 9](https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9)
 * [Star Dodge](https://github.com/ChristerNilsson/StarDodge#star-dodge)
