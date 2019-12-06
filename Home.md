@@ -1,106 +1,92 @@
 ### Education
-***
+
 * [p5Dojo](https://christernilsson.github.io/p5Dojo)
 * [p5Assert](https://christernilsson.github.io/p5Assert)
+* [Coord TrainerX 1D](https://christernilsson.github.io/2019/073-CoordTrainerX-1D)
+* [Coord TrainerY 1D](https://christernilsson.github.io/2019/074-CoordTrainerY-1)
+* [Coord Trainer 1](https://christernilsson.github.io/2017/131-CoordTraine)
+* [Coord Trainer 2](https://christernilsson.github.io/2017/133-CoordTrainer)
 
-    <br><a href="2019/073-CoordTrainerX-1D">Coord TrainerX 1D</a> <!-- execute -->
-    <br><a href="2019/074-CoordTrainerY-1D">Coord TrainerY 1D</a> <!-- execute -->
-    <br><a href="2017/131-CoordTrainer">Coord Trainer 1</a> <!-- execute -->
-    <br><a href="2017/133-CoordTrainer2">Coord Trainer 2</a> <!-- execute -->
+### Environment
 
-    <h3>Environment</h3>
-        <a href="https://p5js.org/reference">p5</a>
-    <br><a href="https://coffeescript.org/">Coffeescript</a>
-    <br><a href="https://www.w3schools.com/js">Javascript</a>
-    <br><a href="https://github.com/ChristerNilsson/Nilsson#nilsson">Nilsson</a>
-    <br><a href="https://underscorejs.org">Underscore</a>
-    <br><a href="https://lodash.com/">Lodash</a>
-    <br><a href="https://www.chaijs.com">Chai</a>
+* [p5](https://p5js.org/reference)
+* [Coffeescript](https://coffeescript.org)
+* [Javascript](https://www.w3schools.com/js)
+* [Nilsson](https://github.com/ChristerNilsson/Nilsson#nilsson)
+* [Underscore](https://underscorejs.org)
+* [Lodash](https://lodash.com)
+* [Chai](https://www.chaijs.com)
+* [CodePen](https://github.com/ChristerNilsson/p5Dojo/tree/master/README3.md#p5dojo-och-codepenio)
+* [Editor Trainer](https://github.com/ChristerNilsson/Lab/tree/master/2017/132-EditorTrainer)
+* [Keyboard Trainer](https://github.com/ChristerNilsson/Lab/tree/master/2017/157-Bokstavsspel/README.md)
+* [Github](https://github.com/ChristerNilsson)
 
-    <br><a href="https://github.com/ChristerNilsson/p5Dojo/tree/master/README3.md#p5dojo-och-codepenio">CodePen</a> <!-- readme -->
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/132-EditorTrainer">Editor Trainer</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/157-Bokstavsspel/README.md">Keyboard Trainer</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/134-SublimeCheatSheet/README.md">Sublime Cheat Sheet</a>
-    <br><a href="https://github.com/ChristerNilsson">GitHub</a>
+### Games
 
-		<h3>Games</h3>
+* [Shortcut](https://christernilsson.github.io/sveltes/017/public)
+* [Time Guessing](https://github.com/ChristerNilsson/Lab/tree/master/2019/081-TimeGuessing)
+* [Guess My Number](https://github.com/ChristerNilsson/Lab/tree/master/2019/065-GuessMyNumberInterval)
+* [Royal Game Of Ur](https://github.com/ChristerNilsson/Lab/tree/master/2019/057-RoyalGameOfUr)
+* [Car Park](https://github.com/ChristerNilsson/Lab/tree/master/2019/055-CarPark#carpark)
+* [Power Arrangers](https://github.com/ChristerNilsson/Lab/tree/master/2019/042-PowerArrangers#power-arrangers)
+* [Rubik's Cube 3D](https://github.com/ChristerNilsson/Lab/tree/master/2019/033-RubikCube3D#rubiks-cube-3d)
+* [2048](https://github.com/ChristerNilsson/Lab/tree/master/2019/021-2048#2048)
+* [15 Puzzle](https://github.com/ChristerNilsson/Lab/tree/master/2019/015-Puzzle#15-puzzle)
+* [Scrambler](https://github.com/ChristerNilsson/Lab/tree/master/2019/016-Scrambler#scrambler)
+* [Centrifuge Balance](https://github.com/ChristerNilsson/Lab/tree/master/2018/098-CentrifugeBalance#centrifuge-balance)
+* [Connect Four MCTS](https://github.com/ChristerNilsson/Lab/tree/master/2018/090-Connect4-MCTS#connect-four---mcts)
+* [GeneralTidsfördriv](https://github.com/ChristerNilsson/Lab/tree/master/2018/056-GeneralensTidsf%C3%B6rdriv#generalens-tidsf%C3%B6rdriv)
+* [Twins](https://github.com/ChristerNilsson/Lab/tree/master/2018/049-Twins#twins)
+* [Taiwanese Remainder](https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder)
+* [Lettero](https://github.com/ChristerNilsson/Lab/tree/master/2017/136-Lettero#136-lettero)
+* [ColorPair](https://github.com/ChristerNilsson/ColorPair#colorpair)
+* [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
+* [p5Complex](https://github.com/ChristerNilsson/p5Complex#p5complex)
+* [Rubik Square 9](https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9)
+* [Star Dodge](https://github.com/ChristerNilsson/StarDodge#star-dodge)
+* [Fotboll](https://github.com/ChristerNilsson/Lab/tree/master/2018/075-kalkyl_fotboll#fotboll)
+* [Pong](https://github.com/ChristerNilsson/Lab/tree/master/2018/081-Pong#pong)
+* [Memory](https://github.com/ChristerNilsson/Lab/tree/master/2018/085-Memory#memory)
+* [Tic Tac Toe](https://github.com/ChristerNilsson/Lab/tree/master/2018/087-TicTacToe#tic-tac-toe)
+* [Four In A Row](https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row)
 
+### Stuff
 
-		<a href="https://christernilsson.github.io/sveltes/017/public">Shortcut</a>
-		<br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/081-TimeGuessing">Time Guessing</a>
-		<br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/065-GuessMyNumberInterval">Guess My Number</a>
-		<br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/057-RoyalGameOfUr">Royal Game Of Ur</a>
-		<br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/055-CarPark#carpark">Car Park</a>
-		<br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/042-PowerArrangers#power-arrangers">Power Arrangers</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/033-RubikCube3D#rubiks-cube-3d">Rubik's Cube 3D</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/021-2048#2048">2048</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/015-Puzzle#15-puzzle">15 Puzzle</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/016-Scrambler#scrambler">Scrambler</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/098-CentrifugeBalance#centrifuge-balance">Centrifuge Balance</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/090-Connect4-MCTS#connect-four---mcts">Connect Four MCTS</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/056-GeneralensTidsf%C3%B6rdriv#generalens-tidsf%C3%B6rdriv">Generalens Tidsfördriv</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/049-Twins#twins">Twins</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder">Taiwanese Remainder</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/136-Lettero#136-lettero">Lettero</a>
-    <br><a href="https://github.com/ChristerNilsson/ColorPair#colorpair">ColorPair</a>
-    <br><a href="https://github.com/ChristerNilsson/Shortcut#shortcut">Shortcut</a>
-    <br><a href="https://github.com/ChristerNilsson/p5Complex#p5complex">p5Complex</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9">Rubik Square 9</a>
-    <br><a href="https://github.com/ChristerNilsson/StarDodge#star-dodge">Star Dodge</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/075-kalkyl_fotboll#fotboll">Fotboll</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/081-Pong#pong">Pong</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/085-Memory#memory">Memory</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/087-TicTacToe#tic-tac-toe">Tic Tac Toe</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row">Four In A Row</a>
+* [Personval](https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem)
+* [ADHD Clock](https://github.com/ChristerNilsson/Lab/tree/master/2018/096-ADHD%20Clock#adhd-clock)
+* [Resistor Calculator](https://github.com/ChristerNilsson/Lab/tree/master/2080-Resistor%20Calculator#calculator-for-resistors-in-series-and-parallel)
+* [Time Measurer](https://github.com/ChristerNilsson/Lab/tree/master/2018/078-TimeMeasurer#timemeasurer)
+* [HP-35 Kalkylator](https://github.com/ChristerNilsson/Lab/tree/master/2018/070-HP35#hp-35)
+* [Rubik Square 18](https://github.com/ChristerNilsson/Lab/tree/master/2017/058-RubikSquare18#058-rubiksquare18)
+* [BouncingBallsShootout](https://github.com/ChristerNilsson/Lab/tree/master/2017/104-BouncingBallsShootout#bouncingballsshootout)
+* [Shortcut GPS](https://github.com/ChristerNilsson/Lab/tree/master/2018/037-Shortcut-GPS#shortcut-gps)
+* [TwineFray](https://github.com/ChristerNilsson/Lab/tree/master/2018/059-TwineFray#twine)
+* [p5Forth3D](https://github.com/ChristerNilsson/p5Forth3D#p5forth3d)
+* [p5Color](https://github.com/ChristerNilsson/p5Color#p5color)
+* [Kalkylator](https://github.com/ChristerNilsson/Lab/tree/master/2018/008-Kalkyl#008-kalkyl)
+* [Talföljder](https://github.com/ChristerNilsson/Lab/tree/master/2018/018-Talf%C3%B6ljder#018-talf%C3%B6ljder)
+* [Koordinatsystem](biggrid.jpg)
+* [Klocka 3D](https://github.com/ChristerNilsson/Lab/tree/master/2018/017-Klocka3D#017-klocka3d)
+* [Subway Simulator](https://github.com/ChristerNilsson/Lab/tree/master/2017/075-simulator-Linje17#tunnelbanan)
+* [Bezier Clock](https://github.com/ChristerNilsson/Lab/tree/master/2017/081-BezierClock#bezier-clock)
+* [Calendar Clock](https://github.com/ChristerNilsson/Lab/tree/master/2017/082-CalendarClock#calendar-clock)
+* [Friskis o Svettis](https://github.com/ChristerNilsson/Lab/tree/master/2017/108-Friskis%26Svettis#108-friskis-o-svettis)
+* [Random HTML](https://github.com/ChristerNilsson/Lab/tree/master/2017/129-RandomHTML#129-randomhtml)
+* [10 PRINT](https://github.com/ChristerNilsson/Lab/tree/master/2017/097-10print#10-print)
+* [Times Table](https://github.com/ChristerNilsson/Lab/tree/master/2018/048-Times-Tables#times-table)
+* [Green Rain](https://github.com/ChristerNilsson/Lab/tree/master/2017/018-Green%20Rain#green-rain)
+* [Quite Rubbish Clock](https://github.com/ChristerNilsson/Lab/tree/master/2017/062-QRcode#qrcode)
+* [Timer HTML](https://github.com/ChristerNilsson/Lab/tree/master/2017/142-Timer-HTML#142-timer-html)
+* [Timer Graphic](https://github.com/ChristerNilsson/Lab/tree/master/2017/143-Timer-Graphic#143-timer-graphic)
 
-    <h3>Stuff</h3>
-        <a href="https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem">Personval</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/096-ADHD%20Clock#adhd-clock">ADHD Clock</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/080-Resistor%20Calculator#calculator-for-resistors-in-series-and-parallel">Resistor Calculator</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/078-TimeMeasurer#timemeasurer">Time Measurer</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/070-HP35#hp-35">HP-35 Kalkylator</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/058-RubikSquare18#058-rubiksquare18">Rubik Square 18</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/104-BouncingBallsShootout#bouncingballsshootout">BouncingBallsShootout</a>
+### Game Forks
 
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/037-Shortcut-GPS#shortcut-gps">Shortcut GPS</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/059-TwineFray#twine">TwineFray</a>
-    <br><a href="https://github.com/ChristerNilsson/p5Forth3D#p5forth3d">p5Forth3D</a>
-    <br><a href="https://github.com/ChristerNilsson/p5Color#p5color">p5Color</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/008-Kalkyl#008-kalkyl">Kalkylator</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/018-Talf%C3%B6ljder#018-talf%C3%B6ljder">Talföljder</a>
-    <br><a href="biggrid.jpg">Koordinatsystem</a>
-    <br><a href="CodingTrain.html">Coding Train</a>
-    <br><a href="Tylmad.html">Mats Tylmad</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/017-Klocka3D#017-klocka3d">Klocka 3D</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/075-simulator-Linje17#tunnelbanan">Subway Simulator</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/081-BezierClock#bezier-clock">Bezier Clock</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/082-CalendarClock#calendar-clock">Calendar Clock</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/108-Friskis%26Svettis#108-friskis-o-svettis">Friskis o Svettis</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/129-RandomHTML#129-randomhtml">Random HTML</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/097-10print#10-print">10 PRINT</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/048-Times-Tables#times-table">Times Table</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/018-Green%20Rain#green-rain">Green Rain</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/062-QRcode#qrcode">Quite Rubbish Clock</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/142-Timer-HTML#142-timer-html">Timer HTML</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/143-Timer-Graphic#143-timer-graphic">Timer Graphic</a>
+* [Stacks](https://github.com/ChristerNilsson/Lab/tree/master/2017/112-Stacks#stacks)
+* [Snake](https://github.com/ChristerNilsson/Lab/tree/master/2017/027-snake#snake)
+* [Frogger](https://github.com/ChristerNilsson/Lab/tree/master/2017/053-Frogger#mall)
+* [Rubik Square 30](https://github.com/ChristerNilsson/Lab/tree/master/2017/059-RubikSquare30#059-rubiksquare30)
 
-    <h3>Game Forks</h3>
-        <a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/112-Stacks#stacks">Stacks</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/027-snake#snake">Snake</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/053-Frogger#mall">Frogger</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2017/059-RubikSquare30#059-rubiksquare30">Rubik Square 30</a>
+### Work in Progress
 
-    <h3>Work in Progress</h3>
-        <a href="../gpsKarta">GPS Karta</a>
-    <br><a href="https://github.com/ChristerNilsson/Lab/tree/master/2018/083-RodCutting#rod-cutting">Rod Cutting</a>
-
-<!--       <br><a href="2017/151-deploy/">QR Shortcut</a>
-   <br><a href="2018\004-GPSCompass\index.html">GPSCompass</a>
-   <br><a href="2018/005-MobileGUI/index.html">MobileGUI</a>
-   <br><a href="2018\001A-SushiRestaurant\index.html">Restaurant</a>
-   <br><a href="2018\010-Talsyntes\index.html">Talsyntes</a>
-   <br><a href="2018/013-GPSLab/index.html">GPSLab</a>
-   <br><a href="2018/045-MousePressedAndroid/index.html">MousePressedAndroid</a>
-   <br><a href="2018/102-VueQR/index.html">VueQR</a>
--->
-   </body>
+* [GPS Karta](https://christernilsson.github.io/gpsKarta)
+* [Rod Cutting](https://github.com/ChristerNilsson/Lab/tree/master/2018/083-RodCutting#rod-cutting)
