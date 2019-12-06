@@ -40,7 +40,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/049-Twins/index.html) [Twins](https://github.com/ChristerNilsson/Lab/tree/master/2018/049-Twins#twins)
 * [Run](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder/index.html) [Taiwanese Remainder](https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder)
 * [Run](https://christernilsson.github.io/Lab/2017/136-Lettero/index.html) [Lettero](https://github.com/ChristerNilsson/Lab/tree/master/2017/136-Lettero#136-lettero)
-* [ColorPair](https://github.com/ChristerNilsson/ColorPair#colorpair)
+* [Run](https://christernilsson.github.io/ColorPair/index.html) [ColorPair](https://github.com/ChristerNilsson/ColorPair#colorpair) 
 * [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
 * [p5Complex](https://github.com/ChristerNilsson/p5Complex#p5complex)
 * [Rubik Square 9](https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9)
