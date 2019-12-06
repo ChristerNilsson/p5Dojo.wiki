@@ -34,7 +34,7 @@
 * [Run](https://christernilsson.github.io/Lab/2019/021-2048/index.html) [2048](https://github.com/ChristerNilsson/Lab/tree/master/2019/021-2048#2048)
 * [Run](https://christernilsson.github.io/Lab/2019/015-Puzzle/index.html) [15 Puzzle](https://github.com/ChristerNilsson/Lab/tree/master/2019/015-Puzzle#15-puzzle)
 * [Run](https://christernilsson.github.io/Lab/2019/016-Scrambler/index.html) [Scrambler](https://github.com/ChristerNilsson/Lab/tree/master/2019/016-Scrambler#scrambler)
-* [Centrifuge Balance](https://github.com/ChristerNilsson/Lab/tree/master/2018/098-CentrifugeBalance#centrifuge-balance)
+* [Run](https://christernilsson.github.io/Lab/2018/098-CentrifugeBalance/index.html) [Centrifuge Balance](https://github.com/ChristerNilsson/Lab/tree/master/2018/098-CentrifugeBalance#centrifuge-balance)
 * [Connect Four MCTS](https://github.com/ChristerNilsson/Lab/tree/master/2018/090-Connect4-MCTS#connect-four---mcts)
 * [GeneralTidsfördriv](https://github.com/ChristerNilsson/Lab/tree/master/2018/056-GeneralensTidsf%C3%B6rdriv#generalens-tidsf%C3%B6rdriv)
 * [Twins](https://github.com/ChristerNilsson/Lab/tree/master/2018/049-Twins#twins)
