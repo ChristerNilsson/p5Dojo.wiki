@@ -5,7 +5,7 @@
 * [Coord TrainerX 1D](https://christernilsson.github.io/Lab/2019/073-CoordTrainerX-1D)
 * [Coord TrainerY 1D](https://christernilsson.github.io/Lab/2019/074-CoordTrainerY-1D)
 * [Coord Trainer 1](https://christernilsson.github.io/Lab/2017/131-CoordTrainer)
-* [Coord Trainer 2](https://christernilsson.github.io/Lab/2017/133-CoordTrainer)
+* [Coord Trainer 2](https://christernilsson.github.io/Lab/2017/133-CoordTrainer2)
 
 ### Environment
 
