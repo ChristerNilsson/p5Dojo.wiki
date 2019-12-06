@@ -49,7 +49,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/081-Pong/index.html) [Pong](https://github.com/ChristerNilsson/Lab/tree/master/2018/081-Pong#pong)
 * [Run](https://christernilsson.github.io/Lab/2018/085-Memory/index.html) [Memory](https://github.com/ChristerNilsson/Lab/tree/master/2018/085-Memory#memory)
 * [Run](https://christernilsson.github.io/Lab/2018/087-TicTacToe/index.html) [Tic Tac Toe](https://github.com/ChristerNilsson/Lab/tree/master/2018/087-TicTacToe#tic-tac-toe)
-* [Four In A Row](https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row)
+* [Run](https://christernilsson.github.io/Lab/2018/088-FourInARow/index.html) [Four In A Row](https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row)
 
 ### Stuff
 
