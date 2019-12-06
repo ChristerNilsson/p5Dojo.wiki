@@ -44,7 +44,7 @@
 * [Run](https://christernilsson.github.io/Shortcut/index.html) [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
 * [Run](https://christernilsson.github.io/p5Complex/index.html) [p5Complex](https://github.com/ChristerNilsson/p5Complex#p5complex)
 * [Rubik Square 9](https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9)
-* [Star Dodge](https://github.com/ChristerNilsson/StarDodge#star-dodge)
+* [Run](https://christernilsson.github.io/StarDodge/index.html) [Star Dodge](https://github.com/ChristerNilsson/StarDodge#star-dodge)
 * [Fotboll](https://github.com/ChristerNilsson/Lab/tree/master/2018/075-kalkyl_fotboll#fotboll)
 * [Pong](https://github.com/ChristerNilsson/Lab/tree/master/2018/081-Pong#pong)
 * [Memory](https://github.com/ChristerNilsson/Lab/tree/master/2018/085-Memory#memory)
