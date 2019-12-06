@@ -54,8 +54,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/088-FourInARow/index.html) [Four In A Row](https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row)
 
 ### Stuff
-
-* [Pacman Lamp](https://christernilsson.github.io/Lab/2019/112-PacManLamp/index.html) [Original](https://www.temashop.se/pac-man-lampe?gclid=CjwKCAiAlajvBRB_EiwA4vAqiPQwdUn_vzax54ld458w55zosBFaetdyHciywyVdRFpSVphlzBgo5BoCeVUQAvD_BwE)
+* [Pacman Lamp](https://christernilsson.github.io/Lab/2019/112-PacManLamp/index.html) 
 * [Personval](https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem)
 * [ADHD Clock](https://github.com/ChristerNilsson/Lab/tree/master/2018/096-ADHD%20Clock#adhd-clock)
 * [Resistor Calculator](https://github.com/ChristerNilsson/Lab/tree/master/2080-Resistor%20Calculator#calculator-for-resistors-in-series-and-parallel)
