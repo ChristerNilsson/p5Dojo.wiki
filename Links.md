@@ -25,7 +25,7 @@
 ### Games
 
 * [Run](https://christernilsson.github.io/sveltes/017/public) Shortcut
-* [Run](https://github.com/ChristerNilsson/Lab/tree/master/2019/081-TimeGuessing) Time Guessing
+* [Run](https://christernilsson.github.io/Lab/2019/081-TimeGuessing/) [Time Guessing](https://github.com/ChristerNilsson/Lab/tree/master/2019/081-TimeGuessing)
 * [Run](https://christernilsson.github.io/Lab/2019/065-GuessMyNumberInterval) [Guess My Number](https://github.com/ChristerNilsson/Lab/tree/master/2019/065-GuessMyNumberInterval)
 * [Royal Game Of Ur](https://github.com/ChristerNilsson/Lab/tree/master/2019/057-RoyalGameOfUr)
 * [Car Park](https://github.com/ChristerNilsson/Lab/tree/master/2019/055-CarPark#carpark)
