@@ -45,7 +45,7 @@
 * [Run](https://christernilsson.github.io/p5Complex/index.html) [p5Complex](https://github.com/ChristerNilsson/p5Complex#p5complex)
 * [Rubik Square 9](https://github.com/ChristerNilsson/Lab/tree/master/2017/060-RubikSquare9#rubiksquare9)
 * [Run](https://christernilsson.github.io/StarDodge/index.html) [Star Dodge](https://github.com/ChristerNilsson/StarDodge#star-dodge)
-* [Fotboll](https://github.com/ChristerNilsson/Lab/tree/master/2018/075-kalkyl_fotboll#fotboll)
+* [Run](https://christernilsson.github.io/Lab/2018/075-kalkyl_fotboll/index.html) [Fotboll](https://github.com/ChristerNilsson/Lab/tree/master/2018/075-kalkyl_fotboll#fotboll)
 * [Pong](https://github.com/ChristerNilsson/Lab/tree/master/2018/081-Pong#pong)
 * [Memory](https://github.com/ChristerNilsson/Lab/tree/master/2018/085-Memory#memory)
 * [Tic Tac Toe](https://github.com/ChristerNilsson/Lab/tree/master/2018/087-TicTacToe#tic-tac-toe)
