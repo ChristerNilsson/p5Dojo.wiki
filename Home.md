@@ -1,6 +1,8 @@
 ### Education
-[p5Dojo](https://christernilsson.github.io/p5Dojo/)
-    <br><a href="../p5Assert">p5Assert</a>
+***
+* [p5Dojo](https://christernilsson.github.io/p5Dojo)
+* [p5Assert](https://christernilsson.github.io/p5Assert)
+
     <br><a href="2019/073-CoordTrainerX-1D">Coord TrainerX 1D</a> <!-- execute -->
     <br><a href="2019/074-CoordTrainerY-1D">Coord TrainerY 1D</a> <!-- execute -->
     <br><a href="2017/131-CoordTrainer">Coord Trainer 1</a> <!-- execute -->
