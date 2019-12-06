@@ -38,7 +38,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/090-Connect4-MCTS/index.html) [Connect Four MCTS](https://github.com/ChristerNilsson/Lab/tree/master/2018/090-Connect4-MCTS#connect-four---mcts)
 * [Run](https://christernilsson.github.io/Lab/2018/056-GeneralensTidsf%C3%B6rdriv/index.html) [Generalens Tidsfördriv](https://github.com/ChristerNilsson/Lab/tree/master/2018/056-GeneralensTidsf%C3%B6rdriv#generalens-tidsf%C3%B6rdriv)
 * [Run](https://christernilsson.github.io/Lab/2018/049-Twins/index.html) [Twins](https://github.com/ChristerNilsson/Lab/tree/master/2018/049-Twins#twins)
-* [Taiwanese Remainder](https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder)
+* [Run](https://christernilsson.github.io/Lab/2018/028-TaiwaneseRemainder/index.html) [Taiwanese Remainder](https://github.com/ChristerNilsson/Lab/tree/master/2018/028-TaiwaneseRemainder#028-taiwaneseremainder)
 * [Lettero](https://github.com/ChristerNilsson/Lab/tree/master/2017/136-Lettero#136-lettero)
 * [ColorPair](https://github.com/ChristerNilsson/ColorPair#colorpair)
 * [Shortcut](https://github.com/ChristerNilsson/Shortcut#shortcut)
