@@ -31,7 +31,7 @@
 * [Run](https://christernilsson.github.io/Lab/2019/055-CarPark/) [Car Park](https://github.com/ChristerNilsson/Lab/tree/master/2019/055-CarPark#carpark)
 * [Run](https://christernilsson.github.io/Lab/2019/042-PowerArrangers/index.html) [Power Arrangers](https://github.com/ChristerNilsson/Lab/tree/master/2019/042-PowerArrangers#power-arrangers)
 * [Run](https://christernilsson.github.io/Lab/2019/033-RubikCube3D/index.html) [Rubik's Cube 3D](https://github.com/ChristerNilsson/Lab/tree/master/2019/033-RubikCube3D#rubiks-cube-3d)
-* [2048](https://github.com/ChristerNilsson/Lab/tree/master/2019/021-2048#2048)
+* [Run](https://christernilsson.github.io/Lab/2019/021-2048/index.html) [2048](https://github.com/ChristerNilsson/Lab/tree/master/2019/021-2048#2048)
 * [15 Puzzle](https://github.com/ChristerNilsson/Lab/tree/master/2019/015-Puzzle#15-puzzle)
 * [Scrambler](https://github.com/ChristerNilsson/Lab/tree/master/2019/016-Scrambler#scrambler)
 * [Centrifuge Balance](https://github.com/ChristerNilsson/Lab/tree/master/2018/098-CentrifugeBalance#centrifuge-balance)
