@@ -11,7 +11,8 @@
 
 * [p5 Ref](https://p5js.org/reference)
 * [Coffeescript](https://coffeescript.org)
-* [Javascript](https://www.w3schools.com/js)
+* [w3schools](https://www.w3schools.com/js)
+* [Mozilla](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 * [Nilsson](https://github.com/ChristerNilsson/Nilsson#nilsson)
 * [Underscore](https://underscorejs.org)
 * [Lodash](https://lodash.com)
