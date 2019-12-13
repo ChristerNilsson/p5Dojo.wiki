@@ -26,7 +26,7 @@
 
 ### Games
 
-* [Run](https://christernilsson.github.io/Lab/2019/118-Kalaha/) [Kalaha](https://github.com/ChristerNilsson/Lab/tree/master/2019/118-Kalaha)
+* [Run](https://christernilsson.github.io/Lab/2019/118-Kalaha/) [Kalaha](https://github.com/ChristerNilsson/Lab/tree/master/2019/118-Kalaha) [HoKuanYu](https://github.com/ChristerNilsson/Lab/tree/master/2019/118-HoKuanYu)
 * [Run](https://christernilsson.github.io/sveltes/017/public) [Shortcut](https://github.com/ChristerNilsson/svelte-projects/wiki/017)
 * [Run](https://christernilsson.github.io/Lab/2019/081-TimeGuessing/) [Time Guessing](https://github.com/ChristerNilsson/Lab/tree/master/2019/081-TimeGuessing)
 * [Run](https://christernilsson.github.io/Lab/2019/065-GuessMyNumberInterval) [Guess My Number](https://github.com/ChristerNilsson/Lab/tree/master/2019/065-GuessMyNumberInterval)
