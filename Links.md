@@ -96,5 +96,5 @@
 
 ### Work in Progress
 
-* [GPS Karta](https://christernilsson.github.io/gpsKarta)
+* [[GPS Karta]]
 * [Rod Cutting](https://github.com/ChristerNilsson/Lab/tree/master/2018/083-RodCutting#rod-cutting)
