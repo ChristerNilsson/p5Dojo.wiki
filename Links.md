@@ -57,6 +57,7 @@
 * [Run](https://christernilsson.github.io/Lab/2018/088-FourInARow/index.html) [Four In A Row](https://github.com/ChristerNilsson/Lab/tree/master/2018/088-FourInARow#four-in-a-row)
 
 ### Stuff
+* [Run](https://github.com/ChristerNilsson/Lab/tree/master/2020/008-LatticeMultInteractive/index.html) [Lattice Multiplication]()
 
 * [Pacman Lampa](https://christernilsson.github.io/Lab/2019/112-PacManLamp/index.html) 
 [Original](https://www.temashop.se/pac-man-lampe?gclid=CjwKCAiAlajvBRB_EiwA4vAqiPQwdUn_vzax54ld458w55zosBFaetdyHciywyVdRFpSVphlzBgo5BoCeVUQAvD_BwE)
