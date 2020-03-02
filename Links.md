@@ -58,8 +58,7 @@
 
 ### Stuff
 
-* [Run](https://christernilsson.github.io/Lab/2020/008-LatticeMultInteractive/index.html) [Lattice Multiplication]()
-
+* [Run](https://christernilsson.github.io/Lab/2020/008-LatticeMultInteractive/index.html) [Lattice Multiplication](https://github.com/ChristerNilsson/Lab/tree/master/2020/008-LatticeMultInteractive#lattice-multiplication)
 * [Pacman Lampa](https://christernilsson.github.io/Lab/2019/112-PacManLamp/index.html) 
 [Original](https://www.temashop.se/pac-man-lampe?gclid=CjwKCAiAlajvBRB_EiwA4vAqiPQwdUn_vzax54ld458w55zosBFaetdyHciywyVdRFpSVphlzBgo5BoCeVUQAvD_BwE)
 * [Run](https://christernilsson.github.io/Lab/2019/010B-Personval/index.html) [Personval](https://github.com/ChristerNilsson/Lab/tree/master/2019/010B-Personval#nytt-valsystem)
