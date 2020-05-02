@@ -4,3 +4,5 @@
 * [2020-18A](https://christernilsson.github.io/gpsKarta?nr=4)
 * [2020-18B](https://christernilsson.github.io/gpsKarta?nr=5)
 * [2020-18C](https://christernilsson.github.io/gpsKarta?nr=6)
+* [2020-19A](https://christernilsson.github.io/gpsKarta?nr=19A)
+* [2020-19B](https://christernilsson.github.io/gpsKarta?nr=19B)
