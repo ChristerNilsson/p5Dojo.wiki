@@ -8,6 +8,9 @@
 * [2020-19B](https://christernilsson.github.io/gpsKarta?map=19B)
 * [Nackareservatet gränser](https://christernilsson.github.io/gpsKarta?map=Nackareservatet)
 * [Skarpnäck](https://christernilsson.github.io/gpsKarta?map=skarpnäck)
+
+# Debug
+
 * [2020-19A debug](https://christernilsson.github.io/gpsKarta?map=19A&debug=1)
 * [2020-19B debug](https://christernilsson.github.io/gpsKarta?map=19B&debug=1)
 * [Skarpnäck debug](https://christernilsson.github.io/gpsKarta?map=skarpnäck&debug=1)
