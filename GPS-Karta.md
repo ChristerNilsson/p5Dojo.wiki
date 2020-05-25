@@ -1,4 +1,6 @@
 * [Nackareservatet](https://christernilsson.github.io/gpsKarta?map=1)
+* [Nackareservatet gränser](https://christernilsson.github.io/gpsKarta?map=Nackareservatet)
+* [Skarpnäck](https://christernilsson.github.io/gpsKarta?map=skarpnäck)
 * [Solvik](https://christernilsson.github.io/gpsKarta?map=2)
 * [Alviksskolan](https://christernilsson.github.io/gpsKarta?map=3)
 * [2020-18A](https://christernilsson.github.io/gpsKarta?map=18A)
@@ -11,8 +13,9 @@
 * [2020-21A](https://christernilsson.github.io/gpsKarta?map=21A)
 * [2020-21B](https://christernilsson.github.io/gpsKarta?map=21B)
 * [2020-21C](https://christernilsson.github.io/gpsKarta?map=21C)
-* [Nackareservatet gränser](https://christernilsson.github.io/gpsKarta?map=Nackareservatet)
-* [Skarpnäck](https://christernilsson.github.io/gpsKarta?map=skarpnäck)
+* [2020-22A](https://christernilsson.github.io/gpsKarta?map=22A)
+* [2020-22B](https://christernilsson.github.io/gpsKarta?map=22B)
+* [2020-22C](https://christernilsson.github.io/gpsKarta?map=22C)
 
 ### Debug
 
@@ -24,4 +27,7 @@
 * [2020-21A](https://christernilsson.github.io/gpsKarta?map=21A&debug=1)
 * [2020-21B](https://christernilsson.github.io/gpsKarta?map=21B&debug=1)
 * [2020-21C](https://christernilsson.github.io/gpsKarta?map=21C&debug=1)
+* [2020-22A](https://christernilsson.github.io/gpsKarta?map=22A&debug=1)
+* [2020-22B](https://christernilsson.github.io/gpsKarta?map=22B&debug=1)
+* [2020-22C](https://christernilsson.github.io/gpsKarta?map=22C&debug=1)
 
