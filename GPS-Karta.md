@@ -16,6 +16,9 @@
 * [2020-22A](https://christernilsson.github.io/gpsKarta?map=22A)
 * [2020-22B](https://christernilsson.github.io/gpsKarta?map=22B)
 * [2020-22C](https://christernilsson.github.io/gpsKarta?map=22C)
+* [2020-23A](https://christernilsson.github.io/gpsKarta?map=23A)
+* [2020-23B](https://christernilsson.github.io/gpsKarta?map=23B)
+* [2020-23C](https://christernilsson.github.io/gpsKarta?map=23C)
 
 ### Debug
 
