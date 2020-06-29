@@ -3,6 +3,8 @@
 * [Skarpnäck](https://christernilsson.github.io/gpsKarta?map=skarpnäck)
 * [Solvik](https://christernilsson.github.io/gpsKarta?map=2)
 * [Alviksskolan](https://christernilsson.github.io/gpsKarta?map=3)
+* [Sandakällan](https://christernilsson.github.io/gpsKarta?map=Sandakällan)
+* [Erstavik](https://christernilsson.github.io/gpsKarta?map=Erstavik)
 * [2020-18A](https://christernilsson.github.io/gpsKarta?map=18A)
 * [2020-18B](https://christernilsson.github.io/gpsKarta?map=18B)
 * [2020-18C](https://christernilsson.github.io/gpsKarta?map=18C)
@@ -21,8 +23,6 @@
 * [2020-23C](https://christernilsson.github.io/gpsKarta?map=23C)
 * [2020-SommarN](https://christernilsson.github.io/gpsKarta?map=2020-SommarN)
 * [2020-SommarS](https://christernilsson.github.io/gpsKarta?map=2020-SommarS)
-* [Sandakällan](https://christernilsson.github.io/gpsKarta?map=Sandakällan)
-* [Erstavik](https://christernilsson.github.io/gpsKarta?map=Erstavik)
 
 ### Debug
 
