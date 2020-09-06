@@ -26,7 +26,7 @@
 
 ### Games
 
-* [Run](https://christernilsson.github.io/Lab/2020/027-MonkeyGame/) [SudokuHelper](https://github.com/ChristerNilsson/Lab/tree/master/2020/027-MonkeyGame)
+* [Run](https://christernilsson.github.io/Lab/2020/027-MonkeyGame/) [MonkeyGame](https://github.com/ChristerNilsson/Lab/tree/master/2020/027-MonkeyGame)
 * [Run](https://christernilsson.github.io/Lab/2020/025-SudokuHelper/) [SudokuHelper](https://github.com/ChristerNilsson/Lab/tree/master/2020/025-SudokuHelper)
 * [Run](https://christernilsson.github.io/Lab/2020/016-ScrollVideos/index.html) [Scroll Videos](https://github.com/ChristerNilsson/Lab/tree/master/2020/016-ScrollVideos)
 * [Run](https://christernilsson.github.io/Lab/2020/001-TekniskaMuseet/) [Tekniska Museet](https://github.com/ChristerNilsson/Lab/tree/master/2020/001-TekniskaMuseet)
