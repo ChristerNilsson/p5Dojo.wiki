@@ -102,6 +102,7 @@
 ### Work in Progress
 
 * [[GPS Karta]]
+* [GPS Karta 2](https://github.com/ChristerNilsson/2021/tree/master/013-gpsKarta2)
 * [Rod Cutting](https://github.com/ChristerNilsson/Lab/tree/master/2018/083-RodCutting#rod-cutting)
 * [ZoomPan](https://christernilsson.github.io/Lab/2020/015-ZoomPan/index2.html)
 * [Raphael](https://christernilsson.github.io/Lab/2020/017-Raphael/index.html)
