@@ -61,6 +61,7 @@
 
 ### Stuff
 
+* [10G Magic Squares](https://christernilsson.github.io/2021/024-MagicSquares/index.html)
 * [IntervallTimer](https://christernilsson.github.io/2021/023-IntervallTimer/index.html)
 * [Run](https://christernilsson.github.io/Lab/2019/117-GameOfLife/index.html) [Game of Life](https://github.com/ChristerNilsson/Lab/tree/master/2019/117-GameOfLife)
 * [Run](https://christernilsson.github.io/Lab/2020/008-LatticeMultInteractive/index.html) [Lattice Multiplication](https://github.com/ChristerNilsson/Lab/tree/master/2020/008-LatticeMultInteractive#lattice-multiplication)
