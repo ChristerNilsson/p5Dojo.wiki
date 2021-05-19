@@ -62,6 +62,7 @@
 
 ### Stuff
 
+* [Infinite Magic Squares](https://christernilsson.github.io/2021/025-MagicSquaresBigInt/index.html)
 * [10G Magic Squares](https://christernilsson.github.io/2021/024-MagicSquares/index.html)
 * [IntervallTimer](https://christernilsson.github.io/2021/023-IntervallTimer/index.html)
 * [Run](https://christernilsson.github.io/Lab/2019/117-GameOfLife/index.html) [Game of Life](https://github.com/ChristerNilsson/Lab/tree/master/2019/117-GameOfLife)
