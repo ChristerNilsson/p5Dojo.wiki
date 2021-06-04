@@ -26,6 +26,7 @@
 
 ### Games
 
+* [Mystery Drone](https://observablehq.com/embed/@christer/mystery-drone?cells=title%2Cintro%2Cviewof+state%2Cdistans)
 * [AddMul](https://christernilsson.github.io/2021/022-AddMul/index.html)
 * [Run](https://christernilsson.github.io/2020/027-MonkeyGame/) [MonkeyGame](https://github.com/ChristerNilsson/2020/tree/master/027-MonkeyGame)
 * [Run](https://christernilsson.github.io/2020/025-SudokuHelper/) [SudokuHelper](https://github.com/ChristerNilsson/2020/tree/master/025-SudokuHelper)
