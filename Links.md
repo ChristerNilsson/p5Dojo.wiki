@@ -25,7 +25,8 @@
 * [Github](https://github.com/ChristerNilsson)
 
 ### Games
-* [y=k*x+m](https://observablehq.com/embed/@christer/y-k-x-m?cells=header%2Cinfo%2Cviewof+state%2Ck%2Cm%2Ci%2Ccanvas)
+* [y=k*x+m](https://observablehq.com/embed/@christer/y-k-x-m?cells=header%2Cinfo%2Cviewof+state%2Ck%2Cm%2Ccanvas%2Cantal
+)
 * [Mystery Drone](https://observablehq.com/embed/@christer/mystery-drone?cells=title%2Cintro%2Cviewof+state%2Cdistans)
 * [AddMul](https://christernilsson.github.io/2021/022-AddMul/index.html)
 * [Run](https://christernilsson.github.io/2020/027-MonkeyGame/) [MonkeyGame](https://github.com/ChristerNilsson/2020/tree/master/027-MonkeyGame)
