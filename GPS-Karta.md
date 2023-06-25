@@ -40,4 +40,6 @@
 * [2020-22C](https://christernilsson.github.io/gpsKarta?map=22C&debug=1)
 * [2020-SommarN](https://christernilsson.github.io/gpsKarta?map=2020-SommarN&debug=1)
 * [2020-SommarS](https://christernilsson.github.io/gpsKarta?map=2020-SommarS&debug=1)
+* [2023-SommarN](https://christernilsson.github.io/gpsKarta?map=2023-SommarN&debug=1)
+* [2023-SommarS](https://christernilsson.github.io/gpsKarta?map=2023-SommarS&debug=1)
 
