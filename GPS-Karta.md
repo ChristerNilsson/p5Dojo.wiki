@@ -26,6 +26,16 @@
 * [2023-SommarN](https://christernilsson.github.io/gpsKarta?map=2023-SommarN)
 * [2023-SommarS](https://christernilsson.github.io/gpsKarta?map=2023-SommarS)
 * [gpsKarta-test](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS)
+* [voice 1](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=1)
+* [voice 2](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=2)
+* [voice 3](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=3)
+* [voice 4](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=4)
+* [voice 5](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=5)
+* [voice 6](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=6)
+* [voice 7](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=7)
+* [voice 8](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=8)
+* [voice 9](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=9)
+* [voice 10](https://christernilsson.github.io/gpsKarta-test?map=2023-SommarS&speaker=10)
 * [GS](https://christernilsson.github.io/gpsKarta?map=gs)
 
 ### Debug
